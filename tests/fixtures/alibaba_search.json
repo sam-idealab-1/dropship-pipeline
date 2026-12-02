@@ -1,0 +1,273 @@
+{
+  "message": "request success",
+  "code": "200",
+  "data": {
+    "queryErrCorrection": null,
+    "is48hShipping": null,
+    "categoryList": null,
+    "pagination": {
+      "current": 1,
+      "pageCount": 375659,
+      "pageSize": 20,
+      "totalProductCount": 7513170
+    },
+    "importType": null,
+    "offerList": [
+      {
+        "id": 1601729657282,
+        "productId": "1601729657282",
+        "iconList": null,
+        "agIcon": null,
+        "image": {
+          "mainImage": "https://s.alicdn.com/@sc04/kf/H382f643da6d64329a4328fdb0a9195d3V.jpg_220x220.jpg",
+          "multiImage": null
+        },
+        "information": {
+          "ad": null,
+          "productUrl": "//www.alibaba.com/product-detail/Grain-storage-container-rotary-separator-sealed_1601729657282.html",
+          "title": "Grain storage container rotary separator sealed jar food grade transparent storage round kitchen rice bucket",
+          "isInquiry": null
+        },
+        "promotionInfoVO": {
+          "nonNegotiablePriceStr": null,
+          "localPromotionPriceRangeStr": "$9.54-10.12",
+          "localOriginalPriceRangeStr": "$19.08-20.25",
+          "localPromotionPriceFromStr": "$9.54",
+          "localOriginalPriceFromStr": "$19.08",
+          "priceV2": "$19.08 - $20.25",
+          "promotionPriceV2": "$9.54 - $10.12"
+        },
+        "clickParam": null,
+        "tradePrice": {
+          "minOrder": null,
+          "minOrderV2": null
+        },
+        "supplier": {
+          "supplierCountry": {
+            "icon": null,
+            "id": null
+          },
+          "supplierYear": null,
+          "supplierYearV2": null,
+          "goldSupplierIcon": null
+        },
+        "soldCount": null,
+        "reviews": {
+          "reviewCount": null,
+          "reviewLink": null,
+          "reviewScore": null
+        },
+        "loopSellingPoints": [
+          {
+            "textBold": false,
+            "text": "FREE SHIPPING",
+            "textColor": "#22891F",
+            "prefixIcons": null
+          },
+          {
+            "textBold": false,
+            "text": "SHIP IN 48H",
+            "textColor": "#22891F",
+            "prefixIcons": null
+          }
+        ],
+        "titleIcons": [
+          {
+            "disableBorder": null,
+            "url": "https://img.alicdn.com/imgextra/i2/O1CN01ifhE9B6egiL0QBNY_!!6000000007914-2-tps-208-64.png",
+            "width": 40,
+            "height": 16
+          },
+          {
+            "disableBorder": null,
+            "url": "https://gw.alicdn.com/imgextra/i2/O1CN01EiBgBr1pi31cCfM14_!!6000000005393-2-tps-222-46.png",
+            "width": 225,
+            "height": 46
+          }
+        ],
+        "atmosphereText": null,
+        "isLocalWarehouse": false,
+        "shippingPrice": null,
+        "shippingDays": null,
+        "shippingMethod": null,
+        "totalPrice": null,
+        "sourceChannel": null,
+        "supplierMemberId": "285108422",
+        "profitMargin": 1.1063,
+        "suggestedRetailPrice": "$39.22",
+        "openSearchProductInfo": null,
+        "isDistPrice": null,
+        "isHot": "Y",
+        "tiktokUsReady": "N"
+      },
+      {
+        "id": 1601692165287,
+        "productId": "1601692165287",
+        "iconList": null,
+        "agIcon": null,
+        "image": {
+          "mainImage": "https://s.alicdn.com/@sc04/kf/Hbaa534fa1f9f4a3aa800aeade73f8149D.png_220x220.png",
+          "multiImage": null
+        },
+        "information": {
+          "ad": null,
+          "productUrl": "//www.alibaba.com/product-detail/Geometric-Ring-for-Women-Simple-Design_1601692165287.html",
+          "title": "Geometric Ring for Women Simple Design Daily Wear Finger Ring",
+          "isInquiry": null
+        },
+        "promotionInfoVO": {
+          "nonNegotiablePriceStr": null,
+          "localPromotionPriceRangeStr": "",
+          "localOriginalPriceRangeStr": "$2.92-3.36",
+          "localPromotionPriceFromStr": "",
+          "localOriginalPriceFromStr": "$2.92",
+          "priceV2": "$2.92 - $3.36",
+          "promotionPriceV2": null
+        },
+        "clickParam": null,
+        "tradePrice": {
+          "minOrder": null,
+          "minOrderV2": null
+        },
+        "supplier": {
+          "supplierCountry": {
+            "icon": "https://s.alicdn.com/@icon/flag/assets/us.png",
+            "id": "US"
+          },
+          "supplierYear": "1",
+          "supplierYearV2": "1 yr",
+          "goldSupplierIcon": ""
+        },
+        "soldCount": null,
+        "reviews": {
+          "reviewCount": null,
+          "reviewLink": null,
+          "reviewScore": "5.0"
+        },
+        "loopSellingPoints": [
+          {
+            "textBold": false,
+            "text": "FREE SHIPPING",
+            "textColor": "#22891F",
+            "prefixIcons": null
+          },
+          {
+            "textBold": false,
+            "text": "SHIP IN 48H",
+            "textColor": "#22891F",
+            "prefixIcons": null
+          }
+        ],
+        "titleIcons": [
+          {
+            "disableBorder": null,
+            "url": "https://gw.alicdn.com/imgextra/i2/O1CN01EiBgBr1pi31cCfM14_!!6000000005393-2-tps-222-46.png",
+            "width": 225,
+            "height": 46
+          }
+        ],
+        "atmosphereText": null,
+        "isLocalWarehouse": false,
+        "shippingPrice": null,
+        "shippingDays": null,
+        "shippingMethod": null,
+        "totalPrice": null,
+        "sourceChannel": null,
+        "supplierMemberId": "1720427913",
+        "profitMargin": 1.4937,
+        "suggestedRetailPrice": "$15.86",
+        "openSearchProductInfo": null,
+        "isDistPrice": null,
+        "isHot": "Y",
+        "tiktokUsReady": "Y"
+      },
+      {
+        "id": 1601627199669,
+        "productId": "1601627199669",
+        "iconList": null,
+        "agIcon": null,
+        "image": {
+          "mainImage": "https://s.alicdn.com/@sc04/kf/H16d08fac385a44f0ac5f693f9dd8b69aP.jpg_220x220.jpg",
+          "multiImage": null
+        },
+        "information": {
+          "ad": null,
+          "productUrl": "//www.alibaba.com/product-detail/1pc-Christmas-Rattan-New-Year-Holiday_1601627199669.html",
+          "title": "1pc Christmas Rattan New Year Holiday Party Decorative Item Balcony Railing Door Wreath Decorative Creative Wicker",
+          "isInquiry": null
+        },
+        "promotionInfoVO": {
+          "nonNegotiablePriceStr": null,
+          "localPromotionPriceRangeStr": "$13.42",
+          "localOriginalPriceRangeStr": "$22.36",
+          "localPromotionPriceFromStr": "$13.42",
+          "localOriginalPriceFromStr": "$22.36",
+          "priceV2": "$22.36",
+          "promotionPriceV2": "$13.42"
+        },
+        "clickParam": null,
+        "tradePrice": {
+          "minOrder": null,
+          "minOrderV2": null
+        },
+        "supplier": {
+          "supplierCountry": {
+            "icon": null,
+            "id": null
+          },
+          "supplierYear": null,
+          "supplierYearV2": null,
+          "goldSupplierIcon": null
+        },
+        "soldCount": null,
+        "reviews": {
+          "reviewCount": null,
+          "reviewLink": null,
+          "reviewScore": "5.0"
+        },
+        "loopSellingPoints": [
+          {
+            "textBold": false,
+            "text": "FREE SHIPPING",
+            "textColor": "#22891F",
+            "prefixIcons": null
+          },
+          {
+            "textBold": false,
+            "text": "SHIP IN 48H",
+            "textColor": "#22891F",
+            "prefixIcons": null
+          }
+        ],
+        "titleIcons": [
+          {
+            "disableBorder": null,
+            "url": "https://img.alicdn.com/imgextra/i2/O1CN01ifhE9B6egiL0QBNY_!!6000000007914-2-tps-208-64.png",
+            "width": 40,
+            "height": 16
+          },
+          {
+            "disableBorder": null,
+            "url": "https://gw.alicdn.com/imgextra/i2/O1CN01EiBgBr1pi31cCfM14_!!6000000005393-2-tps-222-46.png",
+            "width": 225,
+            "height": 46
+          }
+        ],
+        "atmosphereText": null,
+        "isLocalWarehouse": false,
+        "shippingPrice": null,
+        "shippingDays": null,
+        "shippingMethod": null,
+        "totalPrice": null,
+        "sourceChannel": null,
+        "supplierMemberId": "271467290",
+        "profitMargin": 2.3666,
+        "suggestedRetailPrice": "$45.18",
+        "openSearchProductInfo": null,
+        "isDistPrice": null,
+        "isHot": "Y",
+        "tiktokUsReady": "N"
+      }
+    ]
+  }
+}

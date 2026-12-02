@@ -1,0 +1,81 @@
+# Dropship pipeline settings. Command-line flags override anything here.
+
+[pipeline]
+# Steps run in this order by `python -m dropship run`.
+steps = ["scrape_alibaba", "select_products"]
+# Where the database (pipeline.db) and exports/ go, relative to this file.
+data_dir = "data"
+
+# ---------------------------------------------------------------------------
+# Step 1: scrape Alibaba's dropshipping catalog
+# ---------------------------------------------------------------------------
+[alibaba]
+# Start from Alibaba's "High-Profit Selections" list and keep only trending products,
+# i.e. products that are both highly profitable and trending.
+section = "high_profit"   # or "market_trending", "top_deals", "fulfillment_ready"; comment out for the whole catalog
+trending_only = true
+
+max_products = 200     # candidates to fetch; step 2 picks the best of these
+page_size = 50         # products per API request (Alibaba accepts up to 100)
+max_pages = 20         # safety cap on requests per run
+delay_seconds = 1.0    # pause between requests; be polite
+currency = "USD"
+language = "en"
+
+# --- More filters Alibaba applies on its side. Uncomment to use. ---
+# keyword = "lamp"
+# category_id = "15"         # `python -m dropship categories` lists ids
+# ship_from = "US"           # `python -m dropship filters` shows counts per country
+# price_min = 5.0            # unit cost, in `currency`
+# price_max = 30.0
+# margin_min = 100           # Alibaba's estimated profit margin, percent
+# margin_max = 300
+# tiktok_us_ready_only = true
+
+# --- Filters this program applies after download (Alibaba's API has no working option for these). ---
+# free_shipping_only = true
+# ship_in_48h_only = true
+# min_rating = 4.5
+
+# ---------------------------------------------------------------------------
+# Step 2: pick the 3 products that look best to start selling today
+# ---------------------------------------------------------------------------
+[select_products]
+top_n = 3
+
+# starter         = 35% margin + 35% dollar profit per unit + 15% ships in 48h + 15% rating (default)
+# margin          = Alibaba's margin estimate, highest first
+# profit_per_unit = suggested retail minus unit cost, in dollars (gross, before shipping/fees)
+# balanced        = margin and dollar profit equally
+rank_by = "starter"
+
+# Requirements a product must meet to be picked.
+require_trending = true
+require_free_shipping = true
+max_cost = 50.0              # highest unit cost; keeps out pricey niche items
+min_profit_per_unit = 10.0   # at least this many dollars between cost and suggested retail
+# min_margin_pct = 100
+# min_rating = 4.5           # few products are rated, so this cuts hard
+
+# Products whose titles name licensed brands (Nintendo, Disney, Nike, ...) are skipped as likely knock-offs.
+# The built-in list is in dropship/steps/select_products.py. Add your own terms here:
+# extra_exclude_keywords = ["hello kitty", "minecraft"]
+
+one_per_supplier = true      # the picks come from different suppliers (near-duplicate titles are always skipped)
+avoid_repeats_days = 30      # skip products recommended in the last 30 days; 0 = allow repeats
+
+# ---------------------------------------------------------------------------
+# Store pages: `python -m dropship site N`, or answer the question after `run`
+# ---------------------------------------------------------------------------
+[site]
+# "claude" writes the page text with Claude: needs `pip install anthropic` and an API key
+# (ANTHROPIC_API_KEY, or `ant auth login`). Without them it falls back to "template",
+# which builds plainer text from Alibaba's title.
+copywriter = "claude"
+claude_model = "claude-opus-5-5"
+
+store_name = ""              # shown in the header; empty = the product's name
+contact_email = ""           # shown on the page if set
+returns_policy = ""          # e.g. "Not happy? Return it within 30 days for a full refund."
+accent_color = "#1f6f5c"     # Buy button and checkmarks; pick a dark color, the button text is white
+open_in_browser = true       # open the page after building it
